@@ -1,0 +1,15 @@
+Antennas used in satellite communication have a few disadvantages, including: 
+ 
+High latency: The distance signals travel can cause delays. 
+ 
+Weather sensitivity: Atmospheric conditions like heavy rain or storms can affect signal quality. 
+ 
+High power requirements: Large satellite dishes and antennas are required to communicate with satellites over long distances. Mobile satellite phones and terminals also need bulky batteries to achieve adequate signal strength. 
+ 
+Directionality: Yagi antennas receive and transmit signals in a specific direction, so they need to be aligned with the signal source. This can be a problem if the signal source is constantly changing or if you need to receive signals from multiple directions. 
+ 
+Cost: Satellite communication networks can be expensive to manufacture, launch, and maintain. 
+ 
+Frequency congestion: Frequency congestion can disrupt communication services. 
+ 
+Interference: There can be interference and proliferation.

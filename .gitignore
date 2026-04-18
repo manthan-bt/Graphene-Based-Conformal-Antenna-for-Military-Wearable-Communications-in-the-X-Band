@@ -1,0 +1,7 @@
+# CST simulation cache and temp folders — too large for git
+CST/*/ModelCache/
+CST/*/Temp/
+CST/*/Result/
+CST/*/SP/
+
+# Keep .cst files and CADData/Export/Model only
