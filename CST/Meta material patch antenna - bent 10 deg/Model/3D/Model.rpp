@@ -1,0 +1,22 @@
+11
+0
+0
+1
+Extract Material Properties
+Extract Permittivity and Permeability from S-Parameters
+1
+M1DC
+S-Parameters
+P
+ED10
+Extract Permittivity and Permeability from S-Parameters^+MWS.rtp
+VBA
+7
+Extract Material Properties\Epsilon_r
+Extract Material Properties\Mu_r
+Extract Material Properties\S1,1
+Extract Material Properties\S2,1
+Extract Material Properties\z
+Extract Material Properties\n
+Extract Material Properties\ExpTerm
+0

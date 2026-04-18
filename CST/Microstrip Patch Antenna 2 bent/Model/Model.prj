@@ -1,0 +1,13 @@
+{
+   "Author": "manth",
+   "Comment": "",
+   "Last Problem Type": "High Frequency",
+   "Last Solver Type": "HF Time Domain",
+   "Last Solver Type Abb": "t",
+   "Mesh Cells": "268,272",
+   "Mesh Type": "Hexahedral",
+   "Modeler Unique ID": "5:microstrip patch antenna 2 bent.cst?6a2c3fc6d4a400fe09177a6840700ed1?15420:numberofparameters=10:port=1>mode=1>zre=0>zim=0:::inw?inl?mw?ml?pw?pl?sh?mt?sw?sl",
+   "ProjectVersion": "'# MWS Version: Version 2025.0 - Aug 30 2024 - ACIS 34.0.1 -",
+   "Results": "Time Domain: S-Parameter",
+   "Version": "3"
+}

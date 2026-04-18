@@ -1,0 +1,45 @@
+{
+    "parameters": [
+        {
+            "expr": "80",
+            "name": "SL",
+            "value": "80"
+        },
+        {
+            "expr": "80",
+            "name": "SW",
+            "value": "80"
+        },
+        {
+            "expr": "1",
+            "name": "SH",
+            "value": "1"
+        },
+        {
+            "expr": "0.003",
+            "name": "Mt",
+            "value": "0.003"
+        },
+        {
+            "expr": "14",
+            "name": "PL",
+            "value": "14"
+        },
+        {
+            "expr": "11",
+            "name": "PW",
+            "value": "11"
+        },
+        {
+            "expr": "4.2",
+            "name": "FL",
+            "value": "4.2"
+        },
+        {
+            "expr": "5.5",
+            "name": "FW",
+            "value": "5.5"
+        }
+    ],
+    "version": 1
+}

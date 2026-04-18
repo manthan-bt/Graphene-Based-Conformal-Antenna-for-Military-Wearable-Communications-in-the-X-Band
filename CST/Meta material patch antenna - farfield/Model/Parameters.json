@@ -1,0 +1,59 @@
+{
+    "parameters": [
+        {
+            "descr": "gap",
+            "expr": "0.3",
+            "name": "g",
+            "value": "0.3"
+        },
+        {
+            "descr": "substrate height",
+            "expr": "0.25",
+            "name": "h",
+            "value": "0.25"
+        },
+        {
+            "descr": "outer ring width",
+            "expr": "2.2",
+            "name": "f1",
+            "value": "2.2"
+        },
+        {
+            "descr": "inner ring width",
+            "expr": "1.5",
+            "name": "f2",
+            "value": "1.5"
+        },
+        {
+            "descr": "out length",
+            "expr": "2.5",
+            "name": "ls",
+            "value": "2.5"
+        },
+        {
+            "descr": "wire width",
+            "expr": "0.14",
+            "name": "lw",
+            "value": "0.14"
+        },
+        {
+            "descr": "split width",
+            "expr": "0.15",
+            "name": "s",
+            "value": "0.15"
+        },
+        {
+            "descr": "thickness",
+            "expr": "0.017",
+            "name": "t",
+            "value": "0.017"
+        },
+        {
+            "descr": "ring width",
+            "expr": "0.2",
+            "name": "w",
+            "value": "0.2"
+        }
+    ],
+    "version": 1
+}

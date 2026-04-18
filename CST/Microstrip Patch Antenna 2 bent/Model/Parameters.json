@@ -1,0 +1,55 @@
+{
+    "parameters": [
+        {
+            "expr": "76",
+            "name": "SL",
+            "value": "76"
+        },
+        {
+            "expr": "59",
+            "name": "SW",
+            "value": "59"
+        },
+        {
+            "expr": "0.035",
+            "name": "Mt",
+            "value": "0.035"
+        },
+        {
+            "expr": "1.5",
+            "name": "SH",
+            "value": "1.5"
+        },
+        {
+            "expr": "38",
+            "name": "PL",
+            "value": "38"
+        },
+        {
+            "expr": "29.5",
+            "name": "PW",
+            "value": "29.5"
+        },
+        {
+            "expr": "2.86",
+            "name": "ML",
+            "value": "2.86"
+        },
+        {
+            "expr": "SL/2 -PL/2",
+            "name": "MW",
+            "value": "19"
+        },
+        {
+            "expr": "0.74",
+            "name": "InL",
+            "value": "0.74"
+        },
+        {
+            "expr": "9",
+            "name": "InW",
+            "value": "9"
+        }
+    ],
+    "version": 1
+}
